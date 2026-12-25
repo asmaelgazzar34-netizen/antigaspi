@@ -1,0 +1,2 @@
+<%@ include file="haut.jspf" %>
+<h2>Tableau de bord</h2><table><tr><th>Statut<th>Nombre<th>Montant (DH)</tr><c:forEach var="s" items="${stats}"><tr><td>${s[0]}<td>${s[1]}<td>${s[2]}</c:forEach></table>

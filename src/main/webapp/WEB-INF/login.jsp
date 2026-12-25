@@ -1,0 +1,4 @@
+<%@ include file="haut.jspf" %>
+<p class="msg">${erreur}</p>
+<h2>Se connecter</h2><form method="post" action="login"><input type="hidden" name="csrf" value="${csrf}"><input type="hidden" name="action" value="connecter"><input type="hidden" name="nom"><input type="email" name="email" placeholder="E-mail" required> <input type="password" name="mdp" placeholder="Mot de passe" required> <button>Se connecter</button></form>
+<h2>Créer un compte</h2><form method="post" action="login"><input type="hidden" name="csrf" value="${csrf}"><input type="hidden" name="action" value="inscrire"><input name="nom" placeholder="Nom" required> <input type="email" name="email" placeholder="E-mail" required> <input type="password" name="mdp" placeholder="Mot de passe" required> <button>Créer un compte</button></form>

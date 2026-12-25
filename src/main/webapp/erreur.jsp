@@ -1,0 +1,1 @@
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" isErrorPage="true" %><h1>Action impossible</h1><p>Vérifiez votre saisie ou vos droits.</p><a href="${pageContext.request.contextPath}/app/paniers">Retour aux paniers</a>

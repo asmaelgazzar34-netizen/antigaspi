@@ -1,0 +1,11 @@
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<!doctype html><html lang="fr"><meta name="viewport" content="width=device-width"><title>Anti-gaspi</title>
+<style>body{font:16px/1.5 Verdana,sans-serif;max-width:52rem;margin:auto;padding:1rem;background:#f3f8f2;color:#173a2a}
+h1{font:2rem Georgia,serif;border-bottom:6px solid #f2b705}table{width:100%;border-collapse:collapse;background:#fff}td,th{padding:.5rem;border:1px solid #cfdccd;text-align:left}
+nav,nav form{display:flex;gap:1rem}form{display:inline}input,button{font:inherit;padding:.3rem}button{background:#1f6b45;color:#fff;border:0;cursor:pointer}.msg{background:#fde8a8;padding:.5rem}</style>
+<h1>Anti-gaspi</h1>
+<c:if test="${not empty user}"><nav><c:if test="${user.role=='ADMIN'}"><a href="admin">Administration</a></c:if><a href="paniers">Paniers</a><a href="reservations">Réservations</a>
+<c:if test="${user.role=='COMMERCANT'}"><a href="stats">Tableau de bord</a></c:if>
+<form method="post" action="logout"><input type="hidden" name="csrf" value="${csrf}"><button>Se déconnecter</button></form></nav></c:if>
+<c:if test="${not empty message}"><p class="msg"><c:out value="${message}"/></p><c:remove var="message" scope="session"/></c:if>
